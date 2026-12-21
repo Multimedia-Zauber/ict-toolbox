@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="description" content="ICT Toolbox – offline Zahlensysteme, ASCII, Bit/Byte, Subnetze, Base64 und Prüfsummen.">
+<title>ICT Toolbox</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="core.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Zum Inhalt</a>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-mark" aria-hidden="true">&gt;_</div><div><strong>ICT Toolbox</strong><small>Multimedia Zauber</small></div></div>
+    <nav aria-label="Werkzeuge" id="navigation"></nav>
+    <div class="sidebar-bottom"><span class="status"><i></i><span data-i18n="local">Offline · lokal</span></span><span>v1.0.0</span></div>
+  </aside>
+  <main id="main" tabindex="-1">
+    <header class="topbar">
+      <span id="breadcrumb" class="breadcrumb"></span>
+      <div class="settings"><label class="sr-only" for="lang">Language / Sprache</label><select id="lang"><option value="de">DE</option><option value="en">EN</option></select><button id="theme" type="button"></button></div>
+    </header>
+    <div class="workspace">
+      <div class="hero"><div><h1 id="heading"></h1><p id="description"></p></div><span class="hero-icon" id="hero-icon" aria-hidden="true"></span></div>
+      <section id="tool"></section>
+      <footer><span data-i18n="privacy">Deine Eingaben und Dateien verlassen dieses Gerät nicht.</span><a href="https://github.com/Multimedia-Zauber/ict-toolbox" rel="noopener noreferrer" target="_blank">GitHub ↗</a></footer>
+    </div>
+  </main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>Bitte JavaScript aktivieren. / Please enable JavaScript.</noscript>
+</body>
+</html>
