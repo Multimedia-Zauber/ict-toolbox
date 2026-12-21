@@ -1,0 +1,8 @@
+{
+  "name": "ict-toolbox",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline ICT calculation toolbox",
+  "scripts": { "test": "node --test tests/core.test.js", "check": "node --check core.js && node --check app.js" },
+  "engines": { "node": ">=20" }
+}
